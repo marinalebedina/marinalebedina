@@ -16,25 +16,29 @@ Currently exploring production ML infrastructure, model serving and evaluation, 
 
 ## 🚀 Selected Projects
 
-### ⚙️ Production ML Scoring System — In Progress
+### ☁️ [ComputeIQ](https://github.com/marinalebedina/ComputeIQ)
 
-Fault-tolerant batch ML inference system designed to explore how large-scale model scoring pipelines behave under real production failure modes.
+End-to-end cloud infrastructure analytics platform designed to analyze resource utilization, infrastructure costs, and capacity efficiency.
 
-**Python · SQLAlchemy · PostgreSQL/SQLite · ML Systems · Distributed Systems**
+**Python · SQL · PostgreSQL · dbt · Airflow · Docker**
 
-Currently implementing:
-- Partitioned batch inference and worker-based processing
-- Durable job and partition state
-- Automatic retries with exponential backoff
-- Idempotent prediction writes
-- Failure tracking and recovery
-- Model and feature-snapshot versioning
-- Data validation and quarantine
-- Production observability and fault injection
+Focus areas:
+- Automated ingestion of infrastructure telemetry
+- Incremental data processing and idempotent pipelines
+- Analytical data modeling and data quality validation
+- CPU, GPU, and memory utilization metrics
+- Infrastructure cost and resource efficiency analysis
+- Workflow orchestration and containerized deployment
 
----
+### 🔎 [USCIS Case Tracking System](https://github.com/marinalebedina/USCIStracker)
 
-### 🧠 Tiny Transformer from Scratch
+Data pipeline and interactive analytics application for collecting, processing, and exploring USCIS case-status data at scale.
+
+**Python · REST APIs · Streamlit · Data Pipelines · Analytics**
+
+Built API ingestion, status normalization, case-range processing, and interactive analytics for exploring case patterns.
+
+### 🧠 [Tiny Transformer from Scratch](https://github.com/marinalebedina/mini-gpt-systems-lab)
 
 Transformer language model implemented from core components to understand the mechanics of modern sequence models rather than relying on high-level model abstractions.
 
@@ -50,7 +54,22 @@ Implemented:
 
 Currently extending the project with controlled ablations on attention heads, context length, and positional information.
 
----
+### 🤖 [Mini GPT Systems Lab](https://github.com/marinalebedina/mini-gpt-systems-lab)
+
+Character-level GPT language model implemented from scratch
+in PyTorch to explore transformer architecture and the
+mechanics of modern language models.
+
+**Python · PyTorch · Deep Learning · Transformers**
+
+Implemented:
+- Character-level tokenization
+- Token and positional embeddings
+- Multi-head causal self-attention
+- Transformer blocks and feed-forward networks
+- Model training and loss evaluation
+- Autoregressive text generation
+- Model checkpointing
 
 ### 📈 Pre-Consensus
 
@@ -68,19 +87,7 @@ Built:
 
 Source code is private while the product is under active development.
 
----
-
-### 🔎 USCIS Case Tracking System
-
-Data pipeline and interactive analytics application for collecting, processing, and exploring USCIS case-status data at scale.
-
-**Python · REST APIs · Streamlit · Data Pipelines · Analytics**
-
-Built API ingestion, status normalization, case-range processing, and interactive analytics for exploring case patterns.
-
----
-
-### ⚡ Exchange Simulator
+### ⚡ [Exchange Simulator](https://github.com/marinalebedina/ExchangeSimulator_UChicago_Project)
 
 Python implementation of a simplified exchange and order-matching engine.
 
@@ -92,13 +99,16 @@ Built order-book and matching logic with an emphasis on clean object-oriented de
 
 ## 🛠 Technical Focus
 
-**Languages:** Python · SQL  
-**ML:** PyTorch · Statistical Modeling · Model Evaluation · Experimentation  
-**Data & Backend:** FastAPI · PostgreSQL · REST APIs · Data Pipelines  
-**Systems:** Distributed Processing · Queues & Workers · Caching · Reliability · Idempotency · Retry Strategies  
-**Product & Visualization:** Streamlit · Interactive Analytics · Data Visualization  
-**Engineering:** Git · Testing · Docker
+**Languages:** Python · SQL · C++ · MATLAB  
+**Data Engineering:** Snowflake · PostgreSQL · Data Modeling · ETL · Data Pipelines · Data Quality  
+**Infrastructure & Orchestration:** Airflow · dbt · Docker · AutoSys  
+**Backend & Systems:** FastAPI · REST APIs · Batch Processing · Idempotency · Retry Strategies  
+**Machine Learning:** PyTorch · Statistical Modeling · Transformers · Model Evaluation  
+**Analytics & Visualization:** Streamlit · Interactive Analytics · Data Visualization  
+**Software Engineering:** Git · Testing · Automation · Production Reliability  
 
 ## 🌱 Currently Building
 
-I'm currently focused on strengthening the bridge between **machine learning and production engineering** — building systems that don't just produce good models, but deploy, scale, recover from failures, and remain observable and reliable in production.
+I'm currently focused on building scalable, reliable data and analytics systems, with a particular interest in cloud infrastructure efficiency, production ML systems, and applied AI.
+
+I enjoy owning technical problems end-to-end — from data modeling and system architecture to implementation, deployment, and continuous improvement.
